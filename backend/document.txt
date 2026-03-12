@@ -1,0 +1,6 @@
+Machine learning is a field of artificial intelligence.
+It allows computers to learn patterns from data.
+Neural networks are widely used in deep learning.
+Transformers introduced the attention mechanism.
+Attention allows models to focus on important words.
+Large language models are built using transformers.
